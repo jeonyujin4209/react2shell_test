@@ -1,0 +1,16 @@
+# Private Keys
+*.pem
+*.ppk
+
+# Claude settings
+.claude/
+
+# Node modules
+node_modules/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
